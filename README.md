@@ -1,5 +1,5 @@
 <p align="center" style="background-color:#0d1117; color:#c9d1d9;">
-  <img src="./elliot.gif" width="100%" height="auto"/>
+  <img src="./MrRobot_2.gif" width="100%" height="auto"/>
 </p>
   
 <samp>
