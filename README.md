@@ -1,16 +1,14 @@
-<p align="center" style="background-color:#0d1117; color:#c9d1d9;">
-  <img src="./MrRobot_2.gif" width="100%" height="auto"/>
+<p align="center">
+  <img src="./MrRobot_2.gif" width="100%" alt="Mr. Robot GIF" />
 </p>
-  
-<samp>
-  
-:3
 
-backend // system eng // linux
+<samp>:3</samp>
 
-<a href="https://omshingare.me"><strong>Personal Website</strong></a> | <a href="mailto:omshingare120@gmail.com"><strong>email</strong></a>
+<samp>backend // systems eng // linux</samp>
 
-i have contributed in below open source repo
-1. <a href="https://github.com/session-foundation/session-android"><strong>Session - secure messaging app</strong></a>
-2. <a href="https://github.com/RMoura98/yonder"><strong>Yonder</strong></a>
-</samp>
+<samp><a href="https://omshingare.me"><strong>personal website</strong></a> | <a href="mailto:omshingare120@gmail.com"><strong>email</strong></a></samp>
+
+<samp>open source contributions:</samp>
+
+1. <samp><a href="https://github.com/session-foundation/session-android"><strong>Session (Android)</strong></a>, a secure messaging app</samp>
+2. <samp><a href="https://github.com/RMoura98/yonder"><strong>Yonder</strong></a></samp>
